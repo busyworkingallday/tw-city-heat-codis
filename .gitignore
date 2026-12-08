@@ -1,0 +1,6 @@
+# 不上傳：截圖與工作紀錄
+*.jpg
+.squad/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
